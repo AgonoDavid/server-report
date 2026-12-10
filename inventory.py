@@ -12,9 +12,8 @@ def load_servers():
 
 servers = load_servers()
 
-#TASK 1
-
-print(len(servers))
+#TASK 1 AND 2
+print(f'Servers',len(servers))
 
 server_running = 0
 server_stopped = 0
@@ -27,3 +26,8 @@ for server in servers:
 
 print(f"Running: {server_running}")
 print(f"Stopped: {server_stopped}")
+
+#TASK 3
+for server in servers:
+    if 'owner' not in server['tags']:
+        print(f'Missing owner tag:',server['name'])
